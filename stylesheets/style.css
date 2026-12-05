@@ -112,6 +112,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+  max-width: 46rem;
 }
 
 .result-container {
@@ -126,8 +127,8 @@ body {
 }
 
 .score-container {
-  width: 8.75rem;
-  height: 8.75rem;
+  width: clamp(8.75rem, 8.75rem + 0.0980392157 * (100vw - 375px), 12.5rem);
+  height: clamp(8.75rem, 8.75rem + 0.0980392157 * (100vw - 375px), 12.5rem);
   margin: 0 auto;
   border-radius: 50%;
   background-image: linear-gradient(#4D21C9, rgba(37, 33, 201, 0));
@@ -211,12 +212,13 @@ body {
 }
 
 .continue-button {
-  width: 84%;
+  width: 100%;
   border-radius: 8rem;
   background-color: #303B59;
   color: #FFF;
   padding: 1rem 0;
   margin: 0 auto;
+  margin-bottom: 2.5rem;
 }
 
 .continue-button:active,
@@ -233,6 +235,32 @@ body {
 
 .attribution a {
   color: hsl(228, 45%, 44%);
+}
+
+@media (660px < width) {
+  body {
+    background-color: #F3F4FD;
+  }
+  main {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .card {
+    flex-direction: row;
+    width: 89.3229166667%;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 2rem;
+  }
+  .result-container {
+    border-radius: 2rem 0 0 2rem;
+    justify-content: space-around;
+  }
+  .summary {
+    padding-top: 2.5rem;
+  }
 }
 
 /*# sourceMappingURL=style.css.map */

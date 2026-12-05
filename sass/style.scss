@@ -146,6 +146,7 @@ body {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
+    max-width: 46rem;
 }
 
 .result-container {
@@ -159,11 +160,12 @@ body {
     border-radius: 0 0 2rem 2rem;
 }
 
-$scoreContainerSide: 8.75rem;
+$side: 8.75rem;
+$scoreContainerSide: clamp($side, $side + calc(15/153 * (100vw - 375px)) , 12.5rem);
 
 .score-container {
-    width: $scoreContainerSide;
-    height: $scoreContainerSide;
+    width: $scoreContainerSide; 
+    height: $scoreContainerSide; 
     margin: 0 auto;
     border-radius: 50%;
     background-image: linear-gradient($gradient-1-left, $gradient-1-right);
@@ -247,12 +249,13 @@ $scoreContainerSide: 8.75rem;
 }
 
 .continue-button {
-    width: calc(315/375 * 100%);
+    width: 100%;
     border-radius: 8rem;
     background-color: $navy-950;
     color: $white;
     padding: 1rem 0;
     margin: 0 auto;
+    margin-bottom: 2.5rem;
 }
 
 .continue-button:active,
@@ -267,3 +270,33 @@ $scoreContainerSide: 8.75rem;
     margin-top: 1rem;
 }
 .attribution a { color: hsl(228, 45%, 44%); }
+
+@media ($MOBILE_MAX_WIDTH < width) {
+    body {
+        background-color: $blue-50;
+    }
+
+    main {
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card {
+        flex-direction: row;
+        width: calc(686/768 * 100%);
+        margin: 0 auto;
+        background-color: white;
+        border-radius: 2rem;
+    }
+
+    .result-container {
+        border-radius: 2rem 0 0 2rem;
+        justify-content: space-around;
+    }
+
+    .summary {
+        padding-top: 2.5rem;
+    }
+}
