@@ -3,42 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-
+  <meta name="description" content="This is a Frontend Mentor practice project">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
+  <link rel="stylesheet" href="./stylesheets/style.css"> 
   <title>Frontend Mentor | Results summary component</title>
-
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
 </head>
 <body>
+  <main>
+    <article class="card">
+      <div class="result-container">
+        <h1 class="text-preset-4 result-header">Your Result</h1>
+        <div class="score-container">
+          <span class="text-preset-1">76</span>
+          <span class="text-preset-5-bold text-preset-responsive result-out-of-100">of 100</span>
+        </div>
+        <div class="feedback-container">
+          <p class="text-preset-3">Great</p>
+          <p class="text-preset-5-medium result-explanation">You scoored higher than 65% of the people who have taken these tests.</p>
+        </div>
+      </div>
+      <div class="summary">
+      <h2 class="text-preset-4">Summary</h2>
 
-  Your Result
-  76
-  of 100
+      <ul class="summary-content">
+        <li class="summary-item" id="reaction-item">
+          <span class="summary-label">
+            <img src="./assets/images/icon-reaction.svg" alt="">
+            <span class="summary-item-label text-preset-5-medium">Reaction</span>
+          </span>
+          <span class="summary-item-score text-preset-5-bold text-preset-responsive"><span class="summary-item-score-numerator">80</span> / 100</span>
+        </li>
 
-  Great
-  You scored higher than 65% of the people who have taken these tests.
-  
-  Summary
+        <li class="summary-item" id="memory-item">
+          <span class="summary-label">
+            <img src="./assets/images/icon-memory.svg" alt="">
+            <span class="summary-item-label text-preset-5-medium">Memory</span>
+          </span>
+          <span class="summary-item-score text-preset-5-bold text-preset-responsive"><span class="summary-item-score-numerator">92</span> / 100</span>
+        </li>
 
-  Reaction
-  80 / 100
+        <li class="summary-item" id="verbal-item">
+          <span class="summary-label">
+            <img src="./assets/images/icon-verbal.svg" alt="">
+            <span class="summary-item-label text-preset-5-medium">Verbal</span>
+          </span>
+          <span class="summary-item-score text-preset-5-bold text-preset-responsive"><span class="summary-item-score-numerator">61</span> / 100</span>
+        </li>
 
-  Memory
-  92 / 100
+        <li class="summary-item" id="visual-item">
+          <span class="summary-label">
+            <img src="./assets/images/icon-visual.svg" alt="">
+            <span class="summary-item-label text-preset-5-medium">Visual</span>
+          </span>
+          <span class="summary-item-score text-preset-5-bold text-preset-responsive"><span class="summary-item-score-numerator">72</span> / 100</span>
+        </li>
+      </ul>
+      </div>
 
-  Verbal
-  61 / 100
-
-  Visual
-  72 / 100
-
-  Continue
-  
+      <button class="text-preset-5-bold continue-button">Continue</button>
+    </article>
+  </main>
   <footer class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
     Coded by <a href="#">Your Name Here</a>.
