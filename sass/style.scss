@@ -209,6 +209,8 @@ $scoreContainerSide: clamp($side, $side + calc(15/153 * (100vw - 375px)) , 12.5r
 .summary-item {
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
     border-radius: .75rem;
     padding: 1rem;
     margin-left: 0;
