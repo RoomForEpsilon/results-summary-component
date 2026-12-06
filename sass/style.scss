@@ -230,22 +230,22 @@ $scoreContainerSide: clamp($side, $side + calc(15/153 * (100vw - 375px)) , 12.5r
     gap: 1rem;
 }
 
-#reaction-item {
+.Reaction-item {
     background-color: $red-50;
     color: $red-400;
 }
 
-#memory-item {
+.Memory-item {
     background-color: $yellow-50;
     color: $yellow-400;
 }
 
-#verbal-item {
+.Verbal-item {
     background-color: $green-50;
     color: $green-500;
 }
 
-#visual-item {
+.visual-item {
     background-color: $blue-50;
     color: $blue-800;
 }
