@@ -31,65 +31,37 @@ Users should be able to:
 
 ### Screenshot
 
-![](./screenshot.jpg)
-
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
-
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it. 
-
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
-
-**Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
+![](./assets/images/screenshot.png)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [GitHub URL here](https://github.com/RoomForEpsilon/results-summary-component)
+- Live Site URL: [Live site URL here](https://roomforepsilon.github.io/results-summary-component/)
 
 ## My process
 
 ### Built with
 
 - Semantic HTML5 markup
-- CSS custom properties
 - Flexbox
-- CSS Grid
 - Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
-
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
+- Sass
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+I attempted this challenge because I have difficulty styling an image when it switches from a column layout to a horizontal one.  I realized too late that this does not use an image, but uses a colored background, so changing from column to horizontal was easy.  Oh well.  The project also included a bonus objective, and that gave me more experience using JavaScript, so this project was overall a benefit to me.
 
-To see how you can add code snippets, see below:
+I'm getting better at using JavaScript.  Adding the content using Javascript instead of hard coding it in html was straightforward for me.  The difficult was using the forEach function.  I'm still new to that kind of thing, and I ran into some errors with await/async.  That's a little advanced for me right now, but it's good to know I should do some tutorials with those.
 
-```html
-<h1>Some HTML code I'm proud of</h1>
+The specific problem I ran into was I had a function getData that retrieved JSON, and I wanted to iterate over the objects in that JSON file, so I used the forEach method.  However, the main problem was that getData is an async function, and I needed to await it.  I couldn't just 
 ```
-```css
-.proud-of-this-css {
-  color: papayawhip;
-}
+await getData().forEach(...);
 ```
-```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
-}
-```
-
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
-
-**Note: Delete this note and the content within this section and replace with your own learnings.**
+Instead, I needed to await the getData function.  So I eventually created a new function, awaited the getData inside it using a new variable, and then it executed as I thought it would.  I still don't understand why I can't await getData.forEach, but I can work through some MDN tutorials to give me a better chance to understand that.
 
 ### Continued development
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
-
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
+I've had ideas of creating a math tutoring website
 
 ### Useful resources
 
