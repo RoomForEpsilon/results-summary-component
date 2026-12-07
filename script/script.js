@@ -9,6 +9,7 @@ async function getData() {
         return await response.json();
     } catch (error) {
         console.error(error.message);
+        return null;
     }
 }
 
@@ -16,45 +17,51 @@ async function populateList() {
 
     const data = await getData();
 
-    data.forEach(element => {
-        const li = document.createElement("li");
-        li.classList.add("summary-item");
-        li.classList.add(element.category + "-item");
 
-        const summaryLabel = document.createElement("span");
-        summaryLabel.classList.add("summary-label");
+    if (data === null) {
+        const errorMessage = document.querySelector(".error-message");
+        errorMessage.textContent = "We couldn't load your summary.  Please reload the page to try again.";
+    } else {
 
-        const iconImg = document.createElement("img");
-        iconImg.src = element.icon;
-        iconImg.alt = "";
+        data.forEach(element => {
+            const li = document.createElement("li");
+            li.classList.add("summary-item");
+            li.classList.add(element.category.toLowerCase() + "-item");
 
-        const summaryItemLabel = document.createElement("span");
-        summaryItemLabel.classList.add("summary-item-label");
-        summaryItemLabel.classList.add("text-preset-5-medium");
-        summaryItemLabel.textContent = element.category;
+            const summaryLabel = document.createElement("span");
+            summaryLabel.classList.add("summary-label");
 
-        const summaryItemScore = document.createElement("span");
-        summaryItemScore.classList.add("summary-item-score");
-        summaryItemScore.classList.add("text-preset-5-bold");
-        summaryItemScore.classList.add("text-preset-responsive");
-        summaryItemScore.textContent = " / 100";
+            const iconImg = document.createElement("img");
+            iconImg.src = element.icon;
+            iconImg.alt = "";
 
-        const summaryItemNumerator = document.createElement("span");
-        summaryItemNumerator.classList.add("summary-item-score-numerator");
-        summaryItemNumerator.textContent = element.score;
+            const summaryItemLabel = document.createElement("span");
+            summaryItemLabel.classList.add("summary-item-label");
+            summaryItemLabel.classList.add("text-preset-5-medium");
+            summaryItemLabel.textContent = element.category;
 
-        summaryItemScore.prepend(summaryItemNumerator);
+            const summaryItemScore = document.createElement("span");
+            summaryItemScore.classList.add("summary-item-score");
+            summaryItemScore.classList.add("text-preset-5-bold");
+            summaryItemScore.classList.add("text-preset-responsive");
+            summaryItemScore.textContent = " / 100";
 
-        summaryLabel.appendChild(iconImg);
-        summaryLabel.appendChild(summaryItemLabel);
+            const summaryItemNumerator = document.createElement("span");
+            summaryItemNumerator.classList.add("summary-item-score-numerator");
+            summaryItemNumerator.textContent = element.score;
 
-        li.appendChild(summaryLabel);
-        li.appendChild(summaryItemScore);
+            summaryItemScore.prepend(summaryItemNumerator);
 
-        const summaryContent = document.querySelector(".summary-content");
-        summaryContent.appendChild(li);
-    });
+            summaryLabel.appendChild(iconImg);
+            summaryLabel.appendChild(summaryItemLabel);
 
+            li.appendChild(summaryLabel);
+            li.appendChild(summaryItemScore);
+
+            const summaryContent = document.querySelector(".summary-content");
+            summaryContent.appendChild(li);
+        });
+    }
 }
 
 populateList();

@@ -193,17 +193,17 @@ body {
   gap: 1rem;
 }
 
-.Reaction-item {
+.reaction-item {
   background-color: #FFF6F6;
   color: #FF5555;
 }
 
-.Memory-item {
+.memory-item {
   background-color: #FFFBF4;
   color: #FFB21E;
 }
 
-.Verbal-item {
+.verbal-item {
   background-color: #F2FCF9;
   color: #00BB8F;
 }

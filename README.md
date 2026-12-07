@@ -32,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub URL here](https://github.com/RoomForEpsilon/results-summary-component)
-- Live Site URL: [Live site URL here](https://roomforepsilon.github.io/results-summary-component/)
+- Solution URL: [GitHub repository](https://github.com/RoomForEpsilon/results-summary-component)
+- Live Site URL: [Live site URL](https://roomforepsilon.github.io/results-summary-component/)
 
 ## My process
 
