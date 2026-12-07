@@ -15,9 +15,6 @@ This is a solution to the [Results summary component challenge on Frontend Mento
   - [Useful resources](#useful-resources)
   - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
-
-**Note: Delete this note and update the table of contents based on what sections you keep.**
 
 ## Overview
 
@@ -49,47 +46,30 @@ Users should be able to:
 
 ### What I learned
 
-I attempted this challenge because I have difficulty styling an image when it switches from a column layout to a horizontal one.  I realized too late that this does not use an image, but uses a colored background, so changing from column to horizontal was easy.  Oh well.  The project also included a bonus objective, and that gave me more experience using JavaScript, so this project was overall a benefit to me.
+I attempted this challenge because I have difficulty styling an image when it switches from a column layout to a horizontal one.  I realized too late that this design uses a colored background instead of an image, so changing from a column layout to a horizontal one was easy.  Oh well.  The project also included a bonus objective, and that gave me more experience using JavaScript, so this project was beneficial to me overall.
 
-I'm getting better at using JavaScript.  Adding the content using Javascript instead of hard coding it in html was straightforward for me.  The difficult was using the forEach function.  I'm still new to that kind of thing, and I ran into some errors with await/async.  That's a little advanced for me right now, but it's good to know I should do some tutorials with those.
+I'm getting better at using JavaScript.  Adding the content using JavaScript instead of hard-coding it in HTML was straightforward for me.  The difficult part was using the `forEach()` method.  I'm still new to that kind of thing, and I ran into some errors with `async` and `await`.  That's a little advanced for me right now, but it's good to know I should work through some tutorials on those concepts.
 
-The specific problem I ran into was I had a function getData that retrieved JSON, and I wanted to iterate over the objects in that JSON file, so I used the forEach method.  However, the main problem was that getData is an async function, and I needed to await it.  I couldn't just 
-```
+The specific problem I ran into was that I had a function, `getData()`, that retrieved JSON, and I wanted to iterate over the objects in that JSON file, so I used the `forEach()` method.  However, the main problem was that `getData()` is an async function, and I needed to await it.  I couldn't simply write:
+
+```js
 await getData().forEach(...);
 ```
-Instead, I needed to await the getData function.  So I eventually created a new function, awaited the getData inside it using a new variable, and then it executed as I thought it would.  I still don't understand why I can't await getData.forEach, but I can work through some MDN tutorials to give me a better chance to understand that.
+
+Instead, I needed to await the result of `getData()`.  So I eventually created a new function, awaited `getData()` inside it, and stored the result in a new variable. Then the code executed as I expected.  I still don't understand why `await getData().forEach(...)` doesn't work, but I can work through some MDN tutorials to understand it better.
 
 ### Continued development
 
-I've had ideas of creating a math tutoring website
+I can see this project as a component of a larger project, like a math competition website.
 
 ### Useful resources
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
-
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
+- [Working with JSON](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/JSON) - This page helped me understand what JSON is.
 
 ### AI Collaboration
 
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
-
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
-
-**Note: Delete this note and the content above if you didn't use AI, or replace with your own experience.**
+I asked ChatGPT to give me reading comprehension quizzes covering the web pages I read.  I also asked it questions when I couldn't figure something out.
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
-
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
-
-## Acknowledgments
-
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
-
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
+- Frontend Mentor - [@RoomForEpsilon](https://www.frontendmentor.io/profile/RoomForEpsilon)
